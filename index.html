@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Game</title>
+    <style>
+        body {
+            background: #172554;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding: 40px 10px;
+        }
+        button {
+            background: #22c55e;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        h1 {
+            color: #facc15;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎮 My First Game</h1>
+    <p>Click the button to play!</p>
+    <h2 id="score">Score: 0</h2>
+    <button onclick="playGame()">PLAY</button>
+    <script>
+        let points = 0;
+        function playGame() {
+            points++;
+            document.getElementById("score").innerText =
+                "Score: " + points;
+        }
+    </script>
+</body>
+</html>
